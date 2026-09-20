@@ -1,0 +1,962 @@
+```html
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Oare avem drepturi? | Educație Socială – Clasa a V-a</title>
+
+  <meta name="description"
+        content="Lecția 1 de Educație Socială pentru clasa a V-a – Oare avem drepturi?">
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* ================================
+       PAGINA LECȚIEI
+       ================================ */
+
+    .lesson-hero {
+      padding: 70px 20px;
+      background: linear-gradient(135deg, #eef5ff, #ffffff);
+      text-align: center;
+    }
+
+    .lesson-hero h1 {
+      font-size: 52px;
+      margin: 10px 0;
+    }
+
+    .lesson-hero .subtitle {
+      font-size: 22px;
+      color: #555;
+      margin-top: 10px;
+    }
+
+    .lesson-badge {
+      display: inline-block;
+      padding: 8px 18px;
+      border-radius: 30px;
+      background: #333;
+      color: white;
+      font-weight: bold;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+
+    .lesson-section {
+      padding: 60px 20px;
+    }
+
+    .lesson-section h2 {
+      font-size: 34px;
+      margin-bottom: 20px;
+    }
+
+    .lesson-section p {
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    /* Obiective */
+
+    .objectives {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .objective {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    .objective span {
+      font-size: 35px;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .objective h3 {
+      margin-bottom: 10px;
+    }
+
+    /* Definiție */
+
+    .definition {
+      margin: 30px 0;
+      padding: 30px;
+      background: #f4f7fb;
+      border-left: 6px solid #333;
+      border-radius: 12px;
+    }
+
+    .definition strong {
+      font-size: 22px;
+    }
+
+    /* Drepturi */
+
+    .rights-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .right-card {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+      transition: transform 0.2s ease;
+    }
+
+    .right-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .right-card .icon {
+      font-size: 40px;
+    }
+
+    .right-card h3 {
+      margin: 10px 0;
+    }
+
+    /* Situații */
+
+    .situation {
+      margin: 25px 0;
+      padding: 25px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+    }
+
+    .situation strong {
+      display: block;
+      margin-bottom: 10px;
+      font-size: 19px;
+    }
+
+    /* Întrebarea mare */
+
+    .question-box {
+      margin: 30px 0;
+      padding: 40px;
+      text-align: center;
+      border-radius: 20px;
+      background: #333;
+      color: white;
+    }
+
+    .question-box h2 {
+      font-size: 32px;
+    }
+
+    .question-box p {
+      color: white;
+    }
+
+    /* Quiz */
+
+    .quiz {
+      margin-top: 30px;
+    }
+
+    .quiz-question {
+      background: white;
+      padding: 25px;
+      margin-bottom: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+    }
+
+    .quiz-question button {
+      display: block;
+      width: 100%;
+      text-align: left;
+      margin: 8px 0;
+      padding: 14px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background: #f8f8f8;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .quiz-question button:hover {
+      background: #eeeeee;
+    }
+
+    .answer {
+      margin-top: 15px;
+      font-weight: bold;
+      display: none;
+    }
+
+    /* Recapitulare */
+
+    .recap {
+      background: #f4f7fb;
+      padding: 30px;
+      border-radius: 18px;
+      margin-top: 30px;
+    }
+
+    .recap li {
+      margin: 12px 0;
+      font-size: 18px;
+    }
+
+    /* Buton */
+
+    .back-button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 24px;
+      border-radius: 30px;
+      background: #333;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .back-button:hover {
+      opacity: 0.85;
+    }
+
+    /* Mobil */
+
+    @media (max-width: 800px) {
+
+      .objectives,
+      .rights-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .lesson-hero h1 {
+        font-size: 38px;
+      }
+
+      .lesson-section h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+
+<body>
+
+<!-- ================================
+     MENIU
+     ================================ -->
+
+<header class="site-header">
+
+  <nav class="nav wrap">
+
+    <a class="brand" href="index.html" aria-label="Acasă">
+      <span class="brand-icon">◉</span>
+
+      <span>
+        <b>Educație Socială</b>
+        <small>5–8</small>
+      </span>
+    </a>
+
+    <button
+      class="menu-btn"
+      aria-label="Deschide meniul"
+      onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      ☰
+    </button>
+
+    <div class="nav-links">
+
+      <a href="index.html">Acasă</a>
+
+      <a href="index.html#despre">
+        Despre mine
+      </a>
+
+      <a href="index.html#clase">
+        Clasele 5–8
+      </a>
+
+      <a href="teste.html">
+        Teste inițiale
+      </a>
+
+      <a href="index.html#resurse">
+        Resurse
+      </a>
+
+      <a href="index.html#contact">
+        Contact
+      </a>
+
+    </div>
+
+  </nav>
+
+</header>
+
+
+<main>
+
+<!-- ================================
+     TITLU
+     ================================ -->
+
+<section class="lesson-hero">
+
+  <div class="wrap">
+
+    <span class="lesson-badge">
+      EDUCAȚIE SOCIALĂ • CLASA A V-A
+    </span>
+
+    <h1>
+      Oare avem drepturi? ⚖️
+    </h1>
+
+    <p class="subtitle">
+      Lecția 1 – Drepturile copilului
+    </p>
+
+    <p>
+      Descoperim ce sunt drepturile și de ce fiecare copil are drepturi.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- ================================
+     CE VOM ÎNVĂȚA
+     ================================ -->
+
+<section class="lesson-section wrap">
+
+  <p class="eyebrow">
+    LA FINALUL LECȚIEI
+  </p>
+
+  <h2>
+    Ce vom învăța?
+  </h2>
+
+  <div class="objectives">
+
+    <div class="objective">
+
+      <span>📖</span>
+
+      <h3>
+        Ce este un drept?
+      </h3>
+
+      <p>
+        Vom afla ce înseamnă să ai un drept.
+      </p>
+
+    </div>
+
+
+    <div class="objective">
+
+      <span>👧</span>
+
+      <h3>
+        Drepturile copilului
+      </h3>
+
+      <p>
+        Vom descoperi câteva dintre cele mai importante drepturi ale copiilor.
+      </p>
+
+    </div>
+
+
+    <div class="objective">
+
+      <span>🤝</span>
+
+      <h3>
+        Drepturi și responsabilități
+      </h3>
+
+      <p>
+        Vom vedea de ce drepturile vin împreună cu responsabilități.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================================
+     CE ESTE UN DREPT
+     ================================ -->
+
+<section class="lesson-section">
+
+  <div class="wrap">
+
+    <p class="eyebrow">
+      SĂ ÎNȚELEGEM
+    </p>
+
+    <h2>
+      Ce este un drept?
+    </h2>
+
+    <p>
+      Un <strong>drept</strong> este ceea ce unei persoane îi este permis
+      sau garantat să aibă, să facă sau să primească.
+    </p>
+
+
+    <div class="definition">
+
+      <strong>
+        🧠 Pe scurt:
+      </strong>
+
+      <p>
+        Drepturile ne ajută să trăim în siguranță, să fim respectați
+        și să ne putem dezvolta.
+      </p>
+
+    </div>
+
+    <p>
+      Drepturile nu depind de faptul că suntem bogați sau săraci,
+      de locul în care ne-am născut sau de aspectul nostru.
+      Toți copiii au drepturi.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- ================================
+     DREPTURILE COPILULUI
+     ================================ -->
+
+<section class="lesson-section">
+
+  <div class="wrap">
+
+    <p class="eyebrow">
+      DREPTURILE COPILULUI
+    </p>
+
+    <h2>
+      Ce drepturi avem?
+    </h2>
+
+    <div class="rights-grid">
+
+
+      <div class="right-card">
+
+        <div class="icon">❤️</div>
+
+        <h3>
+          Dreptul la viață
+        </h3>
+
+        <p>
+          Fiecare copil are dreptul să trăiască și să se dezvolte.
+        </p>
+
+      </div>
+
+
+      <div class="right-card">
+
+        <div class="icon">🏠</div>
+
+        <h3>
+          Dreptul la familie
+        </h3>
+
+        <p>
+          Copiii au dreptul să crească într-un mediu familial
+          care să le ofere îngrijire și protecție.
+        </p>
+
+      </div>
+
+
+      <div class="right-card">
+
+        <div class="icon">🎓</div>
+
+        <h3>
+          Dreptul la educație
+        </h3>
+
+        <p>
+          Fiecare copil are dreptul să meargă la școală
+          și să primească educație.
+        </p>
+
+      </div>
+
+
+      <div class="right-card">
+
+        <div class="icon">🛡️</div>
+
+        <h3>
+          Dreptul la protecție
+        </h3>
+
+        <p>
+          Copiii trebuie protejați împotriva violenței,
+          abuzului și exploatării.
+        </p>
+
+      </div>
+
+
+      <div class="right-card">
+
+        <div class="icon">💬</div>
+
+        <h3>
+          Dreptul de a fi ascultat
+        </h3>
+
+        <p>
+          Copiii au dreptul să își exprime opinia în problemele
+          care îi privesc.
+        </p>
+
+      </div>
+
+
+      <div class="right-card">
+
+        <div class="icon">⚽</div>
+
+        <h3>
+          Dreptul la joacă și odihnă
+        </h3>
+
+        <p>
+          Copiii au nevoie de timp pentru joacă, odihnă
+          și activități potrivite vârstei lor.
+        </p>
+
+      </div>
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================================
+     SITUAȚII
+     ================================ -->
+
+<section class="lesson-section">
+
+  <div class="wrap">
+
+    <p class="eyebrow">
+      GÂNDEȘTE-TE!
+    </p>
+
+    <h2>
+      Drepturile în viața de zi cu zi
+    </h2>
+
+
+    <div class="situation">
+
+      <strong>
+        🏫 Situația 1
+      </strong>
+
+      <p>
+        Maria are 11 ani și merge la școală în fiecare zi.
+        Ce drept este respectat?
+      </p>
+
+      <p>
+        👉 <strong>Dreptul la educație.</strong>
+      </p>
+
+    </div>
+
+
+    <div class="situation">
+
+      <strong>
+        💬 Situația 2
+      </strong>
+
+      <p>
+        Profesorul îi întreabă pe elevi ce părere au despre
+        organizarea unei activități în clasă.
+      </p>
+
+      <p>
+        👉 Este respectat dreptul copilului de a-și exprima opinia.
+      </p>
+
+    </div>
+
+
+    <div class="situation">
+
+      <strong>
+        🛡️ Situația 3
+      </strong>
+
+      <p>
+        Un copil este lovit în mod repetat de un adult.
+        Este respectat vreun drept al copilului?
+      </p>
+
+      <p>
+        👉 Nu. Copilul are dreptul la protecție împotriva violenței.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================================
+     ÎNTREBAREA CENTRALĂ
+     ================================ -->
+
+<section class="lesson-section">
+
+  <div class="wrap">
+
+    <div class="question-box">
+
+      <h2>
+        ❓ Oare avem drepturi?
+      </h2>
+
+      <p>
+        Da. Fiecare copil are drepturi.
+      </p>
+
+      <p>
+        Dar drepturile noastre nu înseamnă că putem face orice.
+      </p>
+
+      <p>
+        Trebuie să respectăm și drepturile celorlalți.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================================
+     DREPTURI + RESPONSABILITĂȚI
+     ================================ -->
+
+<section class="lesson-section">
+
+  <div class="wrap">
+
+    <p class="eyebrow">
+      FOARTE IMPORTANT
+    </p>
+
+    <h2>
+      Drepturile vin și cu responsabilități
+    </h2>
+
+    <p>
+      A avea drepturi nu înseamnă că putem face orice.
+      Trebuie să respectăm și drepturile celorlalți.
+    </p>
+
+
+    <div class="recap">
+
+      <ul>
+
+        <li>
+          🎓 Am dreptul la educație →
+          am responsabilitatea de a participa la activitățile școlare.
+        </li>
+
+        <li>
+          💬 Am dreptul să îmi exprim opinia →
+          trebuie să respect și opiniile celorlalți.
+        </li>
+
+        <li>
+          🏫 Am dreptul să fiu respectat →
+          trebuie să îi respect și eu pe ceilalți.
+        </li>
+
+        <li>
+          ⚽ Am dreptul la joacă →
+          trebuie să respect regulile și ceilalți copii.
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================================
+     MINI QUIZ
+     ================================ -->
+
+<section class="lesson-section">
+
+  <div class="wrap">
+
+    <p class="eyebrow">
+      VERIFICĂ-ȚI CUNOȘTINȚELE
+    </p>
+
+    <h2>
+      Mini-quiz 🧠
+    </h2>
+
+
+    <div class="quiz">
+
+
+      <!-- Întrebarea 1 -->
+
+      <div class="quiz-question">
+
+        <h3>
+          1. Cine are drepturi?
+        </h3>
+
+        <button onclick="showAnswer('a1')">
+          A. Doar adulții
+        </button>
+
+        <button onclick="showAnswer('a1')">
+          B. Doar elevii cu note bune
+        </button>
+
+        <button onclick="showAnswer('a1')">
+          C. Toți copiii
+        </button>
+
+        <p id="a1" class="answer">
+          ✅ Răspuns: C. Toți copiii au drepturi.
+        </p>
+
+      </div>
+
+
+      <!-- Întrebarea 2 -->
+
+      <div class="quiz-question">
+
+        <h3>
+          2. Care dintre următoarele este un drept?
+        </h3>
+
+        <button onclick="showAnswer('a2')">
+          A. Dreptul la educație
+        </button>
+
+        <button onclick="showAnswer('a2')">
+          B. Dreptul de a-i jigni pe ceilalți
+        </button>
+
+        <button onclick="showAnswer('a2')">
+          C. Dreptul de a încălca regulile
+        </button>
+
+        <p id="a2" class="answer">
+          ✅ Răspuns: A. Dreptul la educație.
+        </p>
+
+      </div>
+
+
+      <!-- Întrebarea 3 -->
+
+      <div class="quiz-question">
+
+        <h3>
+          3. Ce trebuie să facem cu drepturile celorlalți?
+        </h3>
+
+        <button onclick="showAnswer('a3')">
+          A. Să le ignorăm
+        </button>
+
+        <button onclick="showAnswer('a3')">
+          B. Să le respectăm
+        </button>
+
+        <button onclick="showAnswer('a3')">
+          C. Să le încălcăm
+        </button>
+
+        <p id="a3" class="answer">
+          ✅ Răspuns: B. Trebuie să respectăm drepturile celorlalți.
+        </p>
+
+      </div>
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================================
+     RECAPITULARE
+     ================================ -->
+
+<section class="lesson-section">
+
+  <div class="wrap">
+
+    <p class="eyebrow">
+      REȚINE!
+    </p>
+
+    <h2>
+      Ce trebuie să știm?
+    </h2>
+
+    <div class="recap">
+
+      <ul>
+
+        <li>
+          ✅ Toți copiii au drepturi.
+        </li>
+
+        <li>
+          ✅ Drepturile ne ajută să fim protejați și respectați.
+        </li>
+
+        <li>
+          ✅ Copiii au dreptul la educație.
+        </li>
+
+        <li>
+          ✅ Copiii au dreptul la familie, protecție, odihnă și joacă.
+        </li>
+
+        <li>
+          ✅ Copiii au dreptul să își exprime opinia.
+        </li>
+
+        <li>
+          ✅ Trebuie să respectăm și drepturile celorlalți.
+        </li>
+
+      </ul>
+
+    </div>
+
+
+    <div style="text-align:center;">
+
+      <a class="back-button" href="index.html#clase">
+        ← Înapoi la clasele 5–8
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+</main>
+
+
+<!-- ================================
+     FOOTER
+     ================================ -->
+
+<footer>
+
+  <div class="wrap">
+    © 2026 Osman Enghin • Educație Socială 5–8
+  </div>
+
+</footer>
+
+
+<!-- ================================
+     JAVASCRIPT
+     ================================ -->
+
+<script>
+
+  /* Închiderea meniului pe mobil */
+
+  document
+    .querySelectorAll('.nav-links a')
+    .forEach(a =>
+
+      a.addEventListener('click', () =>
+
+        document
+          .querySelector('.nav-links')
+          .classList
+          .remove('open')
+
+      )
+
+    );
+
+
+  /* Afișarea răspunsului la quiz */
+
+  function showAnswer(id) {
+
+    const answer = document.getElementById(id);
+
+    answer.style.display = "block";
+
+  }
+
+</script>
+
+</body>
+</html>
+```

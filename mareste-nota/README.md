@@ -6,4 +6,4 @@ Test interactiv de Educație socială pentru clasa a V-a.
 - 10 întrebări grilă, verificare automată, punctaj, răspunsuri corecte și explicații.
 - Clasele VI–VIII sunt afișate ca secțiuni în pregătire.
 
-Deschide `index.html` local sau publică folderul prin GitHub Pages.
+Publicare: GitHub Pages (workflow automat la fiecare modificare în acest folder).

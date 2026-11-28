@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Test interactiv de Educație socială – Mărește nota!">
+  <title>Mărește nota! | Educație socială</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="test.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="../index.html"><span class="mark">6–7</span><span>Educație socială<small>Învață. Exersează. Reușește.</small></span></a>
+    <a class="back" href="https://socialacuosman.wordpress.com/">Înapoi la site ↗</a>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <p class="eyebrow">EXERCIȚII ȘI RECAPITULARE</p>
+      <h1>Mărește nota!</h1>
+      <p>Alege clasa și rezolvă testul. La final vei vedea punctajul, răspunsurile corecte și explicațiile.</p>
+    </section>
+
+    <section class="class-picker" aria-labelledby="class-title">
+      <h2 id="class-title">Alege clasa</h2>
+      <div class="class-grid">
+        <button class="class-card active" data-class="5" aria-pressed="true"><span>V</span><strong>Clasa a V-a</strong><small>Prejudecăți, stereotipuri și discriminare</small></button>
+        <button class="class-card" data-class="6" aria-pressed="false"><span>VI</span><strong>Clasa a VI-a</strong><small>Test în pregătire</small></button>
+        <button class="class-card" data-class="7" aria-pressed="false"><span>VII</span><strong>Clasa a VII-a</strong><small>Test în pregătire</small></button>
+        <button class="class-card" data-class="8" aria-pressed="false"><span>VIII</span><strong>Clasa a VIII-a</strong><small>Test în pregătire</small></button>
+      </div>
+      <p id="class-message" class="class-message" aria-live="polite">Ai selectat clasa a V-a. Succes!</p>
+    </section>
+
+    <section id="quiz" class="quiz-panel">
+      <div class="quiz-head">
+        <div><p class="eyebrow">CLASA A V-A</p><h2>Test – Respect și diversitate</h2></div>
+        <div class="counter" id="counter">0 / 10</div>
+      </div>
+      <div class="progress"><span id="progress"></span></div>
+      <p class="instructions">Alege un singur răspuns pentru fiecare întrebare. Poți modifica răspunsurile până apeși „Verifică testul”.</p>
+      <form id="quiz-form">
+        <div id="questions"></div>
+        <div class="actions">
+          <button class="primary" type="submit">Verifică testul</button>
+          <button class="secondary" type="button" id="reset">Reia testul</button>
+        </div>
+      </form>
+      <section id="result" class="result" aria-live="polite" hidden></section>
+    </section>
+
+    <footer>© 2026 · Educație socială cu Prof. Osman</footer>
+  </main>
+</body>
+</html>

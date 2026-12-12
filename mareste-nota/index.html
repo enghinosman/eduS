@@ -18,7 +18,7 @@
     <section class="intro">
       <p class="eyebrow">EXERCIȚII ȘI RECAPITULARE</p>
       <h1>Mărește nota!</h1>
-      <p>Alege clasa și rezolvă testul. La final vei vedea punctajul, răspunsurile corecte și explicațiile.</p>
+      <p>Alege clasa, completează datele și rezolvă testul. La final vei vedea punctajul, răspunsurile corecte și explicațiile.</p>
     </section>
 
     <section class="class-picker" aria-labelledby="class-title">
@@ -37,8 +37,32 @@
         <div><p class="eyebrow">CLASA A V-A</p><h2>Test – Respect și diversitate</h2></div>
         <div class="counter" id="counter">0 / 10</div>
       </div>
+
+      <section class="student-details" aria-labelledby="student-title">
+        <h3 id="student-title">Datele elevului</h3>
+        <div class="student-grid">
+          <label>Nume și prenume
+            <input id="student-name" name="studentName" type="text" autocomplete="name" maxlength="100" required placeholder="Numele și prenumele">
+          </label>
+          <label>Clasa
+            <select id="student-class" name="className" required>
+              <option value="V">Clasa a V-a</option>
+              <option value="VI">Clasa a VI-a</option>
+              <option value="VII">Clasa a VII-a</option>
+              <option value="VIII">Clasa a VIII-a</option>
+            </select>
+          </label>
+          <label class="email-field">Adresă de e-mail
+            <input id="student-email" name="studentEmail" type="email" autocomplete="email" maxlength="150" required placeholder="exemplu@email.com">
+          </label>
+        </div>
+        <p class="privacy-note">Datele și răspunsurile sunt folosite pentru înregistrarea rezultatului și trimiterea raportului către elev și profesor. Nu introduce date care nu sunt necesare. Profesorul trebuie să se asigure că această colectare este aprobată conform regulilor școlii.</p>
+        <label class="consent"><input id="privacy-consent" type="checkbox"> <span>Am citit informarea și sunt de acord cu folosirea datelor completate pentru înregistrarea și comunicarea rezultatului testului.</span></label>
+        <p id="save-status" class="save-status" aria-live="polite">Completează datele și bifează acordul pentru activarea salvării automate.</p>
+      </section>
+
       <div class="progress"><span id="progress"></span></div>
-      <p class="instructions">Alege un singur răspuns pentru fiecare întrebare. Poți modifica răspunsurile până apeși „Verifică testul”.</p>
+      <p class="instructions">Alege un singur răspuns pentru fiecare întrebare. Răspunsurile se salvează automat după ce ai completat datele și ai bifat acordul. Le poți modifica până la finalizarea testului.</p>
       <form id="quiz-form">
         <div id="questions"></div>
         <div class="actions">

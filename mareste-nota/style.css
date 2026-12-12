@@ -10,3 +10,16 @@
 footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 40px}
 @media(max-width:680px){.top{height:66px}.back{font-size:12px}.class-grid{grid-template-columns:repeat(2,1fr)}.class-card{min-height:116px}.class-picker,.quiz-panel{padding:17px;border-radius:15px}.quiz-head{align-items:flex-start}.quiz-head h2{font-size:18px}.intro{padding-top:34px}}
 @media(max-width:380px){.back{max-width:100px;text-align:right}.class-card{padding:11px 9px}}
+
+.student-details{background:#fcf8f9;border:1px solid var(--line);border-radius:14px;padding:18px;margin:20px 0}
+.student-details h3{margin:0 0 14px;color:var(--wine-dark);font-size:17px}
+.student-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.student-grid label{display:grid;gap:5px;font-size:13px;font-weight:700;color:var(--ink)}
+.student-grid input,.student-grid select{width:100%;min-height:43px;border:1px solid #d9cbd0;border-radius:9px;padding:9px 11px;background:#fff;color:var(--ink);font:inherit;font-size:14px}
+.student-grid input:focus,.student-grid select:focus{outline:3px solid #ead2dc;border-color:var(--wine)}
+.email-field{grid-column:1/-1}
+.privacy-note{font-size:12px;line-height:1.5;color:var(--muted);margin:13px 0}
+.consent{display:flex;align-items:flex-start;gap:9px;font-size:12px;line-height:1.45;color:var(--ink);cursor:pointer}
+.consent input{margin-top:3px;accent-color:var(--wine);flex:0 0 auto}
+.save-status{font-size:12px;color:var(--wine);margin:10px 0 0}
+@media(max-width:520px){.student-grid{grid-template-columns:1fr}.email-field{grid-column:auto}.student-details{padding:14px}}
